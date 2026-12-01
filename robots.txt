@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://archermaderacruz11-commits.github.io/am-studio/sitemap.xml
