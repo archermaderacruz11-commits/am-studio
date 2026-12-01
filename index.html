@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" type="image/png" href="Logo AM Studio de Desarrollo Web.png">
+    <meta name="viewport" content="width=device-width, 
+    initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <title> Home | AM studio</title>
+</head>
+
+<body>
+
+    <header class="navegacion">
+        <img src="Logo AM Studio de Desarrollo Web.png" alt="AM Studio">
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav id="menu">
+            <ul>
+                <li class="contacto-movil">
+                    <a href="#contacto">Contáctanos</a>
+                </li>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+        </nav>
+
+        <a href="#contacto" class="boton">Contáctanos</a>
+    </header>
+    <main>
+        <section id="inicio" class="hero">
+            <p class="slogan">DISEÑO · DESARROLLO · INNOVACIÓN</p>
+            <h1>Transformamos ideas <span>en experiencias digitales.</span></h1>
+            <p class="descripcion">Creamos sitios web modernos, rápidos y profesionales para impulsar el crecimiento de
+                tu negocio.</p>
+
+            <div class="boton-hero">
+                <a href="#contacto" class="boton-principal">Inicia tu proyecto</a>
+                <a href="#proyectos" class="boton-secundario">Ver proyectos</a>
+            </div>
+        </section>
+
+        <section id="servicios" class="servicios">
+            <p class="slogan-servicios">LO QUE HACEMOS</p>
+            <h2>Soluciones digitales para tu negocio</h2>
+            <p class="descripcion-servicios">Creamos experiencias digitales que combinan diseño, tecnología y
+                funcionalidad para impulsar tu presencia en internet.</p>
+            <div class="contenedor-servicios">
+                <article class="tarjeta revelar">
+                    <h3>Desarrollo web</h3>
+                    <p>Creamos sitios web modernos, funcionales y personalizados que se adaptan a las necesidades de tu
+                        negocio.</p>
+                </article>
+                <article class="tarjeta revelar">
+                    <h3>Diseño responsive</h3>
+                    <p>Diseñamos experiencias digitales que se adaptan a computadores, tablets y dispositivos móviles.
+                    </p>
+                </article>
+                <article class="tarjeta revelar">
+                    <h3>Optimización web</h3>
+                    <p>Mejoramos el rendimiento, la accesibilidad y el posicionamiento técnico de tu sitio web mediante
+                        buenas prácticas de desarrollo y SEO.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="proyectos" class="proyectos">
+            <p class="slogan-proyectos">NUESTRO PORTAFOLIO</p>
+            <h2>Ideas convertidas en realidad</h2>
+            <p class="descripcion-proyectos">Explora nuestros proyectos y descubre cómo combinamos creatividad, diseño y
+                tecnología para construir experiencias digitales.</p>
+            <div class="contenedor-proyectos">
+                <article class="tarjeta revelar">
+                    <img src="aroma cafe.png" alt="aroma café">
+                    <span class="categoria">DISEÑO Y DESARROLLO WEB</span>
+                    <h3>Aroma Café</h3>
+                    <p class="descripcion-proyectos">Sitio web demostrativo para una cafetería artesanal, con un diseño
+                        elegante, acogedor y adaptable a diferentes dispositivos.</p>
+                    <div class="tecnologias">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Responsive</span>
+                    </div>
+                    <a href="https://archermaderacruz11-commits.github.io/aroma-cafe/?utm_source=chatgpt.com">VER
+                        PROYECTO</a>
+                </article>
+                <article class="tarjeta revelar">
+                    <img src="horizontravel.png" alt="horizon travel">
+                    <span class="categoria">DESARROLLO WEB INTERACTIVO</span>
+                    <h3>Horizon Travel</h3>
+                    <p class="descripcion-proyectos">Sitio web demostrativo para una agencia de viajes, con un diseño
+                        moderno, un carrusel interactivo y una navegación intuitiva.</p>
+                    <div class="tecnologias">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Responsive</span>
+                    </div>
+
+                    <a href="https://archermaderacruz11-commits.github.io/horizon-travel/">VER
+                        PROYECTO</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="nosotros" class="nosotros">
+            <p class="slogan-nosotros">CÓMO TRABAJAMOS</p>
+            <h2>De tu idea a la realidad digital</h2>
+            <p class="descripcion-nosotros">Seguimos un proceso claro, organizado y enfocado en transformar tus ideas en
+                soluciones digitales.</p>
+            <div class="contenedor-nosotros">
+                <article class="paso revelar">
+                    <span class="numero-paso">01</span>
+                    <h3>Planificación</h3>
+                    <p>Analizamos tus necesidades y definimos los objetivos de tu proyecto.</p>
+                </article>
+                <article class="paso revelar">
+                    <span class="numero-paso">02</span>
+                    <h3>Diseño</h3>
+                    <p>Creamos una propuesta visual moderna y adaptada a la identidad de tu negocio.</p>
+                </article>
+                <article class="paso revelar">
+                    <span class="numero-paso">03</span>
+                    <h3>Desarrollo</h3>
+                    <p>
+                    <p>Transformamos el diseño en un sitio web funcional,
+                        optimizado y adaptado a diferentes dispositivos.</p>
+                    </p>
+                </article>
+                <article class="paso revelar">
+                    <span class="numero-paso">04</span>
+                    <h3>Publicación</h3>
+                    <p>Realizamos pruebas y preparamos tu sitio web para su lanzamiento en internet.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+
+            <p class="slogan-contacto">HABLEMOS DE TU PROYECTO</p>
+
+            <h2>¿Listo para llevar tu negocio al siguiente nivel?</h2>
+
+            <p class="descripcion-contacto">
+                Cada gran proyecto comienza con una conversación.
+                Cuéntanos tu idea y construyamos algo increíble juntos.
+            </p>
+
+            <div class="contenedor-contacto">
+
+                <article class="tarjeta-contacto revelar">
+                    <i class="fa-brands fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>Conoce nuestro trabajo y escríbenos directamente.</p>
+                    <a href="https://www.instagram.com/ams_tudioweb/" class="boton-ig">
+                        Enviar mensaje
+                    </a>
+                </article>
+
+                <article class="tarjeta-contacto revelar">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>Correo electrónico</h3>
+                    <p>Cuéntanos los detalles de tu próximo proyecto.</p>
+                    <a href="mailto:amsrudioweb7@gmail.com" class="boton-correo">
+                        Enviar correo
+                    </a>
+                </article>
+
+            </div>
+
+            <p class="horario-contacto">
+                <i class="fa-regular fa-clock"></i>
+                Lunes a sábado · 12:00 p. m. – 10:00 p. m.
+            </p>
+
+        </section>
+    </main>
+    <footer class="pie-pagina">
+        <div class="contenido-footer">
+            <div class="marca-footer">
+                <img src="Logo AM Studio de Desarrollo Web.png" alt="logo AM studio">
+                <p>Transformamos ideas en experiencias digitales.</p>
+            </div>
+            <div class="enlaces-footer">
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="redes-footer">
+                <h3>Síguenos</h3>
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/ams_tudioweb/" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 AM Studio. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
